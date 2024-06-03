@@ -1,1 +1,1 @@
-This is the store module of the medusajs ecommerce website. This is a Nextjs project which is accessible for everyone by end users to buy and search for products. Payment for the product purchase is done using payment gateway PhonePe
+This is the store module of the medusajs ecommerce website. This is a Nextjs project which is accessible for everyone by end users to buy and search for products. Payment for the product purchase is done using payment gateway PhonePe. This uses the backend which doesnt contain inventory module
